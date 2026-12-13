@@ -1,0 +1,22 @@
+{
+  "name": "eco-survi",
+  "version": "1.0.0",
+  "description": "Low-poly 3D survival world built with Three.js and Vite",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}
